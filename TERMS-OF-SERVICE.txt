@@ -1,0 +1,38 @@
+LordBot Terms of Service
+Effective date: 05/12/2026
+Operator: LordBot Team
+Contact: lordpparblx@gmail.com
+
+1. About LordBot
+
+LordBot is a Discord application for managing roleplay communities. Depending on the server’s settings, it handles verification, nicknames, ranks and roles, requests, roleplay records, moderation, and virtual credits. These terms apply to the hosted LordBot application operated by LordBot Team. Use of Discord remains subject to Discord’s Terms of Service and Community Guidelines.
+
+2. Access and server administration
+
+You must be eligible to use Discord. Server owners decide whether to install LordBot and which features, roles, and channels to configure. Owners and approved setup helpers are responsible for keeping configuration and review channels restricted to the people who need access.
+
+A server may need a one-use key to activate LordBot. Timed access starts when the owner redeems the key. At expiry, commands and buttons pause until the owner redeems a new key. Expiry alone does not erase server settings or records. Keep unused activation keys private.
+
+3. Acceptable use
+
+Use LordBot for legitimate community administration and roleplay. Follow Discord’s rules and applicable law. Do not use LordBot to harass, threaten, impersonate, expose private information, or circumvent a server block or access restriction. Submit attachments only if you are allowed to share them. Use roleplay evidence for in-character incidents and avoid unnecessary real-world identifying or sensitive information. For leave requests, give a brief reason without including medical information.
+
+4. Records, decisions, and credits
+
+Roleplay warrants and arrests are fictional community records. Server staff review requests, decide moderation actions, and configure what roles receive access. Contact the server’s staff about a server decision. Contact the LordBot operator about bot misuse, bugs, or requests to exercise privacy rights.
+
+Credits are optional, server-specific points for configured in-server rewards. They have no cash value and cannot be redeemed for money. Server staff can adjust balances and configure rewards.
+
+5. Service changes and suspension
+
+LordBot may be temporarily unavailable during maintenance, outages, or changes to Discord. The operator may change features or block access to address abuse, security risks, or violations of these terms. A server owner may stop using LordBot by removing it. See the LordBot Privacy Policy for what happens to the information LordBot holds.
+
+6. Privacy and contact
+
+Read the LordBot Privacy Policy for information about data use, retention, and deletion requests. Use the support contact at the top of these terms for questions or reports. Your rights under applicable law continue to apply.
+
+Privacy Policy
+https://melonlord225.github.io/LordBot-Policys/PRIVACY-POLICY.txt
+
+Current Terms of Service
+https://melonlord225.github.io/LordBot-Policys/TERMS-OF-SERVICE.txt

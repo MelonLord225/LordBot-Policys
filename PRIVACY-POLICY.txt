@@ -1,0 +1,55 @@
+LordBot Privacy Policy
+Effective date: 05/12/2026
+Operator: LordBot Team
+Privacy contact: lordpparblx@gmail.com
+
+1. Scope
+
+This policy covers the hosted LordBot Discord application operated by LordBot Team. Discord processes information under its own Privacy Policy at https://discord.com/privacy. Server owners and staff configure LordBot and decide how to handle requests, roleplay records, and moderation within their communities.
+
+2. Information LordBot handles and why
+
+• Server configuration and access. LordBot uses Discord server, channel, role, message, and user IDs to store settings, control access, route posts, and manage activation. The operator may store a blocked server’s ID and a note about the block. Activation keys are stored as hashes, with expiry information for timed access.
+• Verification and roles. LordBot uses your Discord user ID, submitted roleplay name and CT number, registration status, and relevant Discord roles to assign roles and format your nickname. It can post rank, division, and training logs in configured channels.
+• Requests and credits. LordBot stores information such as the requester, requested division, leave reason and dates, review outcomes where recorded, and transfer cooldowns. If credits are enabled, it stores balances and the records needed to complete purchases and enforce certification limits.
+• Moderation and roleplay records. LordBot may store a member’s and staff member’s Discord IDs, reasons, dates, warning counts, ban durations, and warrant or arrest attachments. Server staff may submit information about you even if you have never directly used a LordBot command.
+• Diagnostics. LordBot uses operational information such as connection status, uptime, and errors to maintain the service and report problems. Service logs may contain Discord identifiers or error details when something fails.
+
+Discord user IDs and roleplay names linked to an account can be personal information because they distinguish members within a server. Use fictional RP details where possible. Leave requests should contain only the information needed to explain the absence. Avoid including medical details, financial information, or other sensitive real-world information in requests or evidence.
+
+3. Lawful basis
+
+Under UK GDPR, LordBot Team relies on legitimate interests to operate the bot and help server staff manage their roleplay communities. Discord account IDs let LordBot match roles, requests, credits, and records to the correct member. Verification details let it format nicknames and apply the configured roles. Requests, moderation records, and roleplay evidence support staff review. Activation records and limited diagnostics help control access, prevent abuse, and keep the service working.
+
+You can object to this use of your information by contacting the privacy contact above. We will consider your objection in light of the purpose for which we use the information and your circumstances.
+
+4. Where information goes
+
+LordBot posts configured logs and reviews to channels chosen by server administrators. Anyone with access to those channels can see those posts. Moderation history and arrest lookup are restricted by configured permissions. Evidence attachments are stored on the bot host. Evidence from a completed warrant moves to the arrest record. LordBot can upload arrest evidence back to Discord when an authorised user looks up that record. Recipients may save files or copies.
+
+LordBot’s live database and evidence files are stored on the Raspberry Pi where the bot runs, in the United Kingdom. The operator does not make backup copies of LordBot’s database or evidence files. The operator and people responsible for operating the service can access information when needed for support, maintenance, or handling privacy requests. Information may also be disclosed where legally required.
+
+LordBot sends information to Discord when it assigns roles, updates nicknames, or delivers posts and responses. Although LordBot’s local storage is in the United Kingdom, Discord says it processes information in the United States and may store it in other countries. Discord describes its international transfers and safeguards, including its participation in the UK Extension to the EU–U.S. Data Privacy Framework, in its Privacy Policy at https://discord.com/privacy
+
+5. Retention and deletion
+
+When LordBot receives a member departure event, it removes active member information such as registration, current warnings, stored leave and transfer requests, credits, and setup-helper access. Departures that happen while LordBot is offline may be missed. Moderation history and warrant and arrest records can remain after a member leaves.
+
+Authorised staff can delete individual arrest records and their stored evidence. A server data wipe clears server settings and records from live storage. Activation details and any active temporary-ban timers survive the wipe. When LordBot detects that it has been removed from a server, it also clears activation details and temporary-ban timers. The operator may retain a server block record or a record that a key was used to enforce access controls. Pausing a server because its key expired leaves its data in place.
+
+Deleting data from LordBot’s live storage does not automatically remove messages already posted to Discord or copies people downloaded. LordBot’s service logs are stored in the Pi’s system journal and are retained according to the journal’s configured storage and rotation limits.
+
+6. Your choices and rights
+
+To ask for access, correction, or deletion, contact lordpparblx@gmail.com. Include your Discord user ID, the relevant server name or ID, and enough information to identify the record. Do not send passwords, bot tokens, or activation keys. We may ask you to verify your identity before sharing or changing records. We will handle requests promptly and explain if applicable law requires us to retain information.
+
+If applicable to your location, you may also have rights to restrict or object to processing, receive a portable copy, or complain to your data protection authority. You can object to processing by contacting the privacy contact above.
+
+If you are in the United Kingdom, you can complain to the Information Commissioner’s Office (ICO). The ICO explains how to raise a complaint at https://ico.org.uk/for-the-public/how-to-make-a-data-protection-complaint/
+
+7. Updates
+
+Use the privacy contact at the top of this policy for privacy or security concerns.
+
+Current Privacy Policy
+https://melonlord225.github.io/LordBot-Policys/PRIVACY-POLICY.txt
